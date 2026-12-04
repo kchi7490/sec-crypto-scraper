@@ -18,6 +18,9 @@
 - **425** | SPACSphere Acquisition Corp.  (SSAC, SSACR, SSACU, SSACW)  (CIK 0002081300)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2081300/000119312526483965/0001193125-26-483965-index.htm)
 
+- **F-1/A** | BEHNEH Ltd  (BENE)  (CIK 0002136246)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2136246/000121390026126787/0001213900-26-126787-index.htm)
+
 - **ARS** | QUANTUM X LABS INC.  (QXL)  (CIK 0000797542)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/797542/000149315226054994/0001493152-26-054994-index.htm)
 
@@ -33,8 +36,14 @@
 - **DEFM14A** | Silicon Valley Acquisition Corp.  (SVAQ, SVAQU, SVAQW)  (CIK 0002085659)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2085659/000121390026126534/0001213900-26-126534-index.htm)
 
+- **N-CSR** | Amplify ETF Trust  (CIK 0001633061)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1633061/000113322826014862/0001133228-26-014862-index.htm)
+
 - **10-Q** | Phreesia, Inc.  (PHR)  (CIK 0001412408)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1412408/000141240826000276/0001412408-26-000276-index.htm)
+
+- **8-K** | Nakamoto Inc.  (NAKA, NAKAW)  (CIK 0001946573)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1946573/000149315226055340/0001493152-26-055340-index.htm)
 
 - **8-K** | Superplanet, Inc.  (SLE)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/0001437749-26-038615-index.htm)
@@ -54,6 +63,9 @@
 - **425** | Aperture AC  (APUR, APURR)  (CIK 0002093524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2093524/000121390026126451/0001213900-26-126451-index.htm)
 
+- **8-K** | Vulcan Infrastructure & Power Inc.  (VIP)  (CIK 0001844971)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1844971/000162828026077338/0001628280-26-077338-index.htm)
+
 - **8-K** | CANADIAN DERIVATIVES CLEARING CORP  (CIK 0000319643)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/319643/000109991026000324/0001099910-26-000324-index.htm)
 
@@ -62,6 +74,9 @@
 
 - **N-CSR** | Tidal Trust I  (CIK 0001742912)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1742912/000199937126026798/0001999371-26-026798-index.htm)
+
+- **N-CSRS** | Aristotle Funds Series Trust  (CIK 0001959372)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1959372/000113322826014896/0001133228-26-014896-index.htm)
 
 - **8-K** | Bit Digital, Inc  (BTBT)  (CIK 0001710350)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1710350/000121390026126026/0001213900-26-126026-index.htm)
@@ -78,11 +93,23 @@
 - **6-K** | Coincheck Group N.V.  (CNCK, CNCKW)  (CIK 0001913847)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1913847/000162828026076762/0001628280-26-076762-index.htm)
 
+- **6-K** | MOGU Inc.  (MOGU)  (CIK 0001743971)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1743971/000119312526487656/0001193125-26-487656-index.htm)
+
 - **6-K** | Defi Technologies, Inc.  (DEFT)  (CIK 0001888274)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1888274/000127956926001113/0001279569-26-001113-index.htm)
 
+- **6-K** | WISeQey Corp.  (WSKEF)  (CIK 0001738699)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1738699/000121390026126694/0001213900-26-126694-index.htm)
+
+- **6-K** | SEALSQ Corp  (LAES)  (CIK 0001951222)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1951222/000121390026126690/0001213900-26-126690-index.htm)
+
 - **424B5** | Meiwu Technology Co Ltd  (WNW)  (CIK 0001787803)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1787803/000149315226055033/0001493152-26-055033-index.htm)
+
+- **6-K** | Bullish  (BLSH)  (CIK 0001872195)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1872195/000143774926038872/0001437749-26-038872-index.htm)
 
 - **6-K** | NIP Group Inc.  (NIPG)  (CIK 0001966233)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1966233/000149315226054900/0001493152-26-054900-index.htm)
@@ -143,4 +170,16 @@
 
 - **N-CSRS** | iSHARES TRUST  (CIK 0001100663)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000110066326000081/0001100663-26-000081-index.htm)
+
+- **N-CSRS** | NUVEEN MUNICIPAL TRUST/MA  (CIK 0001020660)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1020660/000119312526487918/0001193125-26-487918-index.htm)
+
+- **N-CSRS** | NUVEEN INVESTMENT FUNDS INC  (CIK 0000820892)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/820892/000119312526487911/0001193125-26-487911-index.htm)
+
+- **485APOS** | Tidal Trust II  (CIK 0001924868)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1924868/000199937126026967/0001999371-26-026967-index.htm)
+
+- **485BPOS** | Tidal Trust V  (CIK 0002081107)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2081107/000199937126026963/0001999371-26-026963-index.htm)
 
