@@ -6,6 +6,9 @@
 - **8-K/A** | TruGolf Holdings, Inc.  (TRUG)  (CIK 0001857086)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1857086/000149315226055477/0001493152-26-055477-index.htm)
 
+- **N-CSRS** | CYBER HORNET TRUST  (CIK 0001345125)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1345125/000113322826015048/0001133228-26-015048-index.htm)
+
 - **S-3/A** | Cosmos Health Inc.  (COSM)  (CIK 0001474167)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1474167/000147793226007448/0001477932-26-007448-index.htm)
 
@@ -24,14 +27,26 @@
 - **S-3** | RTB Digital, Inc.  (RTB)  (CIK 0001419275)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1419275/000118518526005831/0001185185-26-005831-index.htm)
 
+- **424B2** | RTB Digital, Inc.  (RTB)  (CIK 0001419275)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1419275/000118518526005834/0001185185-26-005834-index.htm)
+
 - **424H** | Nomura Commercial Asset Depositor Co LLC  (CIK 0002108968)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2108968/000153949726003197/0001539497-26-003197-index.htm)
 
 - **8-K** | Strive, Inc.  (ASST, SATA, SATS)  (CIK 0001920406)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/0001628280-26-077537-index.htm)
 
+- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490248/0001193125-26-490248-index.htm)
+
 - **8-K** | Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)  (CIK 0001050446)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm)
+
+- **8-K** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490244/0001193125-26-490244-index.htm)
+
+- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490249/0001193125-26-490249-index.htm)
 
 - **8-K** | Superplanet, Inc.  (SLE, SUPA)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926038993/0001437749-26-038993-index.htm)
@@ -60,8 +75,20 @@
 - **8-K** | DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1805526/000180552626000199/0001805526-26-000199-index.htm)
 
+- **SF-1/A** | BMO Commercial Mortgage Securities LLC  (CIK 0001861132)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1861132/000153949726003225/0001539497-26-003225-index.htm)
+
 - **DEF 14A** | iSpecimen Inc.  (ISPC)  (CIK 0001558569)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1558569/000121390026127236/0001213900-26-127236-index.htm)
+
+- **6-K** | SILICOM LTD.  (SILC)  (CIK 0000916793)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/916793/000117891326005578/0001178913-26-005578-index.htm)
+
+- **6-K** | Nano Labs Ltd  (NA)  (CIK 0001872302)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1872302/000121390026127457/0001213900-26-127457-index.htm)
+
+- **6-K** | Aurelion Inc.  (AURE)  (CIK 0001765850)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1765850/000121390026127436/0001213900-26-127436-index.htm)
 
 - **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026127075/0001213900-26-127075-index.htm)
@@ -78,11 +105,17 @@
 - **6-K** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000127956926001123/0001279569-26-001123-index.htm)
 
+- **6-K** | Aurelion Inc.  (AURE)  (CIK 0001765850)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1765850/000121390026127468/0001213900-26-127468-index.htm)
+
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006414/0001062993-26-006414-index.htm)
 
 - **N-CSRS** | Destra Multi-Alternative Fund  (DMA)  (CIK 0001523289)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1523289/000182912626013199/0001829126-26-013199-index.htm)
+
+- **FWP** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003229/0001539497-26-003229-index.htm)
 
 - **N-CSR** | Corgi ETF Trust I  (CIK 0002078265)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2078265/000113322826014984/0001133228-26-014984-index.htm)
@@ -92,6 +125,9 @@
 
 - **N-MFP3** | CHARLES SCHWAB FAMILY OF FUNDS  (CIK 0000857156)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/857156/000141036826127728/0001410368-26-127728-index.htm)
+
+- **N-CSR** | VanEck ETF Trust  (CIK 0001137360)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1137360/000093041326003628/0000930413-26-003628-index.htm)
 
 - **ABS-EE** | BMO Commercial Mortgage Securities LLC  (CIK 0001861132)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1861132/000153949726003199/0001539497-26-003199-index.htm)
