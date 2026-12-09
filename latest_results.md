@@ -24,6 +24,9 @@
 - **8-K** | Empery Digital Inc.  (EMPD)  (CIK 0001829794)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/0001683168-26-009330-index.htm)
 
+- **8-K** | CYPHERPUNK TECHNOLOGIES INC.  (CYPH)  (CIK 0001509745)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/0001104659-26-135755-index.htm)
+
 - **S-3** | RTB Digital, Inc.  (RTB)  (CIK 0001419275)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1419275/000118518526005831/0001185185-26-005831-index.htm)
 
@@ -60,8 +63,14 @@
 - **8-K** | Superplanet, Inc.  (SLE, SUPA)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926038993/0001437749-26-038993-index.htm)
 
+- **SCHEDULE 13D** | Superplanet, Inc.  (SLE, SUPA)  (CIK 0001621672)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000119312526491340/0001193125-26-491340-index.htm)
+
 - **8-K/A** | Strive, Inc.  (ASST, SATA, SATS)  (CIK 0001920406)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1920406/000162828026077662/0001628280-26-077662-index.htm)
+
+- **8-A12B** | VS Trust  (SVIX, UVIX)  (CIK 0001793497)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1793497/000121390026127880/0001213900-26-127880-index.htm)
 
 - **1-A POS** | FullPAC, Inc.  (GOTV)  (CIK 0002076148)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2076148/000149315226055902/0001493152-26-055902-index.htm)
@@ -102,6 +111,9 @@
 - **DEF 14A** | iSpecimen Inc.  (ISPC)  (CIK 0001558569)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1558569/000121390026127236/0001213900-26-127236-index.htm)
 
+- **6-K** | Antalpha Platform Holding Co  (ANTA)  (CIK 0002044255)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2044255/000117184326007965/0001171843-26-007965-index.htm)
+
 - **6-K** | SILICOM LTD.  (SILC)  (CIK 0000916793)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/916793/000117891326005578/0001178913-26-005578-index.htm)
 
@@ -129,11 +141,17 @@
 - **6-K** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000127956926001123/0001279569-26-001123-index.htm)
 
+- **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926135797/0001104659-26-135797-index.htm)
+
 - **6-K** | Aurelion Inc.  (AURE)  (CIK 0001765850)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1765850/000121390026127468/0001213900-26-127468-index.htm)
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006414/0001062993-26-006414-index.htm)
+
+- **424B3** | Conexeu Sciences Inc.  (CNXU)  (CIK 0002066836)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2066836/000106299326006442/0001062993-26-006442-index.htm)
 
 - **487** | FT 13385  (CIK 0002154570)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2154570/000144554626009337/0001445546-26-009337-index.htm)
