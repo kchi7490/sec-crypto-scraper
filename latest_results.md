@@ -30,6 +30,12 @@
 - **424B2** | RTB Digital, Inc.  (RTB)  (CIK 0001419275)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1419275/000118518526005834/0001185185-26-005834-index.htm)
 
+- **8-K** | BROADRIDGE FINANCIAL SOLUTIONS, INC.  (BR)  (CIK 0001383312)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm)
+
+- **10-Q** | GameStop Corp.  (GME)  (CIK 0001326380)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/0001326380-26-000075-index.htm)
+
 - **424H** | Nomura Commercial Asset Depositor Co LLC  (CIK 0002108968)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2108968/000153949726003197/0001539497-26-003197-index.htm)
 
@@ -48,14 +54,26 @@
 - **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490249/0001193125-26-490249-index.htm)
 
+- **8-K** | Ionic Digital Inc.  (IOND)  (CIK 0002007691)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/0002007691-26-000030-index.htm)
+
 - **8-K** | Superplanet, Inc.  (SLE, SUPA)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926038993/0001437749-26-038993-index.htm)
 
 - **8-K/A** | Strive, Inc.  (ASST, SATA, SATS)  (CIK 0001920406)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1920406/000162828026077662/0001628280-26-077662-index.htm)
 
+- **1-A POS** | FullPAC, Inc.  (GOTV)  (CIK 0002076148)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2076148/000149315226055902/0001493152-26-055902-index.htm)
+
+- **8-K** | Next Technology Holding Inc.  (NXTT)  (CIK 0001784970)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1784970/000121390026127622/0001213900-26-127622-index.htm)
+
 - **8-K** | Next Technology Holding Inc.  (NXTT)  (CIK 0001784970)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1784970/000121390026127192/0001213900-26-127192-index.htm)
+
+- **8-K** | GameStop Corp.  (GME)  (CIK 0001326380)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm)
 
 - **S-1** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226055705/0001493152-26-055705-index.htm)
@@ -71,6 +89,9 @@
 
 - **N-MFP3** | Fidelity Colchester Street Trust  (CIK 0000356173)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/356173/000003540226007782/0000035402-26-007782-index.htm)
+
+- **DEF 14A** | Greenland Mines Ltd  (GRML, GRMLW)  (CIK 0001907223)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1907223/000121390026127709/0001213900-26-127709-index.htm)
 
 - **8-K** | DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1805526/000180552626000199/0001805526-26-000199-index.htm)
@@ -99,6 +120,9 @@
 - **6-K** | Hello Group Inc.  (MOMO)  (CIK 0001610601)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1610601/000119312526488899/0001193125-26-488899-index.htm)
 
+- **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926135577/0001104659-26-135577-index.htm)
+
 - **6-K** | Bitfufu Inc.  (FUFU, FUFUW)  (CIK 0001921158)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1921158/000121390026127050/0001213900-26-127050-index.htm)
 
@@ -110,6 +134,9 @@
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006414/0001062993-26-006414-index.htm)
+
+- **487** | FT 13385  (CIK 0002154570)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2154570/000144554626009337/0001445546-26-009337-index.htm)
 
 - **N-CSRS** | Destra Multi-Alternative Fund  (DMA)  (CIK 0001523289)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1523289/000182912626013199/0001829126-26-013199-index.htm)
