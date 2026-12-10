@@ -6,11 +6,20 @@
 - **8-K** | CYPHERPUNK TECHNOLOGIES INC.  (CYPH)  (CIK 0001509745)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/0001104659-26-135755-index.htm)
 
+- **8-K** | Myseum.AI, Inc.  (MYSE)  (CIK 0001648960)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1648960/000121390026128126/0001213900-26-128126-index.htm)
+
 - **424B2** | RTB Digital, Inc.  (RTB)  (CIK 0001419275)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1419275/000118518526005834/0001185185-26-005834-index.htm)
 
 - **S-3** | Tron Inc.  (TRON)  (CIK 0001956744)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1956744/000149315226056052/0001493152-26-056052-index.htm)
+
+- **PRE 14A** | ZW Data Action Technologies Inc.  (CNET)  (CIK 0001376321)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1376321/000117184326007992/0001171843-26-007992-index.htm)
+
+- **424B5** | GameStop Corp.  (GME)  (CIK 0001326380)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1326380/000119312526493254/0001193125-26-493254-index.htm)
 
 - **8-K** | BROADRIDGE FINANCIAL SOLUTIONS, INC.  (BR)  (CIK 0001383312)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm)
@@ -18,11 +27,17 @@
 - **10-Q** | GameStop Corp.  (GME)  (CIK 0001326380)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000075/0001326380-26-000075-index.htm)
 
+- **8-K** | Forward Industries, Inc.  (FWDI)  (CIK 0000038264)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/38264/000168316826009393/0001683168-26-009393-index.htm)
+
 - **S-1/A** | Stewards, Inc.  (SWRD)  (CIK 0001795851)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1795851/000166357726000387/0001663577-26-000387-index.htm)
 
 - **424B3** | VS Trust  (SVIX, UVIX)  (CIK 0001793497)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1793497/000121390026127949/0001213900-26-127949-index.htm)
+
+- **F-1/A** | Hacker Interstellar Inc.  (SOUD)  (CIK 0002070237)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2070237/000121390026128116/0001213900-26-128116-index.htm)
 
 - **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490248/0001193125-26-490248-index.htm)
@@ -32,6 +47,9 @@
 
 - **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526490249/0001193125-26-490249-index.htm)
+
+- **8-K** | POWERCOMPUTE, INC.  (PWCM)  (CIK 0001640384)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1640384/000119312526492688/0001193125-26-492688-index.htm)
 
 - **8-K** | ALPHA MODUS HOLDINGS, INC.  (AMOD, AMODW)  (CIK 0001862463)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1862463/000149315226055968/0001493152-26-055968-index.htm)
@@ -66,6 +84,9 @@
 - **6-K** | SILICOM LTD.  (SILC)  (CIK 0000916793)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/916793/000117891326005578/0001178913-26-005578-index.htm)
 
+- **6-K** | VisionSys AI Inc  (VSA)  (CIK 0001592560)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1592560/000121390026128384/0001213900-26-128384-index.htm)
+
 - **6-K** | Nano Labs Ltd  (NA)  (CIK 0001872302)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1872302/000121390026127457/0001213900-26-127457-index.htm)
 
@@ -99,8 +120,17 @@
 - **N-CSR** | VanEck ETF Trust  (CIK 0001137360)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1137360/000093041326003628/0000930413-26-003628-index.htm)
 
+- **485BPOS** | Amplify ETF Trust  (CIK 0001633061)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1633061/000121390026128130/0001213900-26-128130-index.htm)
+
+- **425** | Silicon Valley Acquisition Corp.  (SVAQ, SVAQU, SVAQW)  (CIK 0002085659)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2085659/000121390026128110/0001213900-26-128110-index.htm)
+
 - **425** | Zscaler, Inc.  (ZS)  (CIK 0001713683)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/0001713683-26-000263-index.htm)
+
+- **424B2** | CITIGROUP INC  (C, C-PN, C-PR)  (CIK 0000831001)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326019096/0000950103-26-019096-index.htm)
 
 - **10-Q** | NVIDIA CORP  (NVDA)  (CIK 0001045810)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm)
