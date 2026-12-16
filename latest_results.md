@@ -39,6 +39,9 @@
 - **485APOS** | HSBC FUNDS  (CIK 0000798290)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/798290/000120677426000638/0001206774-26-000638-index.htm)
 
+- **10-Q** | Sports Entertainment Gaming Global Corp  (SEGG)  (CIK 0001673481)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/0001493152-26-056963-index.htm)
+
 - **424B3** | 21Shares Bitcoin ETF  (ARKB, TBIT)  (CIK 0001869699)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1869699/000121390026129389/0001213900-26-129389-index.htm)
 
@@ -68,6 +71,9 @@
 
 - **S-1** | Superplanet, Inc.  (SUPA)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/0001437749-26-039840-index.htm)
+
+- **8-K** | Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)  (CIK 0001050446)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm)
 
 - **8-K** | Zapata Quantum, Inc.  (ZPTA, ZPTAW)  (CIK 0001843714)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1843714/000149315226056850/0001493152-26-056850-index.htm)
@@ -99,14 +105,23 @@
 - **6-K** | SAIHEAT Ltd  (SAIH, SAIHW)  (CIK 0001847075)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1847075/000121390026129358/0001213900-26-129358-index.htm)
 
+- **6-K** | Defi Technologies, Inc.  (DEFT)  (CIK 0001888274)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1888274/000127956926001163/0001279569-26-001163-index.htm)
+
 - **SUPPL** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000106299326006526/0001062993-26-006526-index.htm)
 
 - **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926136790/0001104659-26-136790-index.htm)
 
+- **6-K** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000127956926001164/0001279569-26-001164-index.htm)
+
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006541/0001062993-26-006541-index.htm)
+
+- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006571/0001062993-26-006571-index.htm)
 
 - **424B3** | Hashdex Nasdaq CME Crypto Index ETF  (NCIQ)  (CIK 0002031069)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/0001213900-26-129188-index.htm)
@@ -120,6 +135,9 @@
 - **485APOS** | Nushares ETF Trust  (CIK 0001635073)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1635073/000119312526496811/0001193125-26-496811-index.htm)
 
+- **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032666/0000894189-26-032666-index.htm)
+
 - **N-CEN** | Corgi ETF Trust I  (CIK 0002078265)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2078265/000089418926032633/0000894189-26-032633-index.htm)
 
@@ -131,6 +149,9 @@
 
 - **N-CEN** | Amplify ETF Trust  (CIK 0001633061)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1633061/000119312526496134/0001193125-26-496134-index.htm)
+
+- **485APOS** | Harbor ETF Trust  (CIK 0001860434)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526498703/0001193125-26-498703-index.htm)
 
 - **485BPOS** | TRUST FOR PROFESSIONAL MANAGERS  (CIK 0001141819)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1141819/000089418926032640/0000894189-26-032640-index.htm)
