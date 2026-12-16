@@ -66,6 +66,9 @@
 - **8-K** | Superplanet, Inc.  (SLE, SUPA)  (CIK 0001621672)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926039565/0001437749-26-039565-index.htm)
 
+- **425** | Sono Group N.V.  (SSM)  (CIK 0001840416)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1840416/000117184326008090/0001171843-26-008090-index.htm)
+
 - **253G2** | FullPAC, Inc.  (GOTV)  (CIK 0002076148)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2076148/000149315226056902/0001493152-26-056902-index.htm)
 
@@ -74,6 +77,9 @@
 
 - **8-K** | Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)  (CIK 0001050446)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm)
+
+- **8-K** | TERAWULF INC.  (WULF)  (CIK 0001083301)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/0001628280-26-079803-index.htm)
 
 - **8-K** | Zapata Quantum, Inc.  (ZPTA, ZPTAW)  (CIK 0001843714)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1843714/000149315226056850/0001493152-26-056850-index.htm)
@@ -84,8 +90,14 @@
 - **10-Q** | Cuentas Inc.  (CUEN)  (CIK 0001424657)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1424657/000121390026129658/0001213900-26-129658-index.htm)
 
+- **10-K** | Veradigm Inc.  (CIK 0001124804)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1124804/000162828026079773/0001628280-26-079773-index.htm)
+
 - **10-K** | Aether Holdings, Inc.  (ATHR)  (CIK 0002026353)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2026353/000149315226056873/0001493152-26-056873-index.htm)
+
+- **PREM14C** | Global Arena Holding, Inc.  (CIK 0001138724)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1138724/000149315226057043/0001493152-26-057043-index.htm)
 
 - **8-K** | GameSquare Holdings, Inc.  (GAME)  (CIK 0001714562)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1714562/000149315226056657/0001493152-26-056657-index.htm)
@@ -99,6 +111,15 @@
 - **424B5** | NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026129124/0001213900-26-129124-index.htm)
 
+- **PRE 14A** | CION Investment Corp  (CICB, CICC, CION)  (CIK 0001534254)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1534254/000114036126048359/0001140361-26-048359-index.htm)
+
+- **SCHEDULE 13D/A** | NIP Group Inc.  (NIPG)  (CIK 0001966233)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1966233/000149315226056994/0001493152-26-056994-index.htm)
+
+- **6-K** | UTime Ltd  (FXHO)  (CIK 0001789299)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1789299/000149315226057066/0001493152-26-057066-index.htm)
+
 - **6-K** | Troops, Inc. /Cayman Islands/  (TROO)  (CIK 0001412095)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1412095/000110465926137181/0001104659-26-137181-index.htm)
 
@@ -107,6 +128,9 @@
 
 - **6-K** | Defi Technologies, Inc.  (DEFT)  (CIK 0001888274)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1888274/000127956926001163/0001279569-26-001163-index.htm)
+
+- **6-K** | BTC Digital Ltd.  (BTCT)  (CIK 0001796514)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1796514/000121390026130129/0001213900-26-130129-index.htm)
 
 - **SUPPL** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000106299326006526/0001062993-26-006526-index.htm)
@@ -135,14 +159,32 @@
 - **485APOS** | Nushares ETF Trust  (CIK 0001635073)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1635073/000119312526496811/0001193125-26-496811-index.htm)
 
+- **497** | BlackRock ETF Trust  (CIK 0001761055)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1761055/000119312526499216/0001193125-26-499216-index.htm)
+
+- **485BPOS** | Tidal Trust II  (CIK 0001924868)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1924868/000199937126027779/0001999371-26-027779-index.htm)
+
 - **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032666/0000894189-26-032666-index.htm)
 
 - **N-CEN** | Corgi ETF Trust I  (CIK 0002078265)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2078265/000089418926032633/0000894189-26-032633-index.htm)
 
+- **1-A/A** | Nomyx Technology Labs Inc.  (CIK 0002065495)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2065495/000168316826009578/0001683168-26-009578-index.htm)
+
+- **S-4/A** | ENDRA Life Sciences Inc.  (NDRA)  (CIK 0001681682)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1681682/000119312526499567/0001193125-26-499567-index.htm)
+
 - **1-A/A** | Altivera Vision Inc.  (CIK 0002154249)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2154249/000149315226056518/0001493152-26-056518-index.htm)
+
+- **485APOS** | iSHARES TRUST  (CIK 0001100663)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526499523/0001193125-26-499523-index.htm)
+
+- **485APOS** | iSHARES TRUST  (CIK 0001100663)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526499533/0001193125-26-499533-index.htm)
 
 - **N-CEN** | CoinShares ETF Trust  (CIK 0001877493)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1877493/000119312526495437/0001193125-26-495437-index.htm)
