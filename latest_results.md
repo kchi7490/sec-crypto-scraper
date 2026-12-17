@@ -117,6 +117,9 @@
 - **485APOS** | iSHARES TRUST  (CIK 0001100663)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526499533/0001193125-26-499533-index.htm)
 
+- **FWP** | BANK OF MONTREAL /CAN/  (BMO, AIQD, AIQU, BERZ, BNKD, BNKU, BRZD, BRZL, BULZ, CARD, CARU, DULL, FLYD, FLYU, FNGD, FNGO, FNGS)  (CIK 0000927971)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/927971/000183988226060669/0001839882-26-060669-index.htm)
+
 - **485APOS** | Nushares ETF Trust  (CIK 0001635073)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1635073/000119312526496811/0001193125-26-496811-index.htm)
 
@@ -131,6 +134,9 @@
 
 - **18-K/A** | EUROPEAN INVESTMENT BANK  (CIK 0000033745)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/33745/000095015726001368/0000950157-26-001368-index.htm)
+
+- **253G2** | Altivera Vision Inc.  (CIK 0002154249)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2154249/000149315226057196/0001493152-26-057196-index.htm)
 
 - **485APOS** | Harbor ETF Trust  (CIK 0001860434)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526498703/0001193125-26-498703-index.htm)
