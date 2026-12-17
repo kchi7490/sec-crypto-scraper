@@ -6,11 +6,17 @@
 - **10-K** | BNB PLUS CORP.  (BNBX)  (CIK 0000744452)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/744452/000110465926137430/0001104659-26-137430-index.htm)
 
+- **8-K** | Forward Industries, Inc.  (FWDI)  (CIK 0000038264)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/0001683168-26-009621-index.htm)
+
 - **10-Q** | BNB Standard Corp  (BNC, BNCWW, BNCWZ)  (CIK 0001482541)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1482541/000148254126000094/0001482541-26-000094-index.htm)
 
 - **10-K** | Veradigm Inc.  (CIK 0001124804)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1124804/000162828026079773/0001628280-26-079773-index.htm)
+
+- **S-3ASR** | Grayscale Bitcoin Trust ETF  (GBTC)  (CIK 0001588489)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1588489/000119312526501270/0001193125-26-501270-index.htm)
 
 - **10-K** | AI Era Corp.  (AERA)  (CIK 0001605331)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1605331/000166357726000414/0001663577-26-000414-index.htm)
@@ -29,6 +35,12 @@
 
 - **PREM14C** | Global Arena Holding, Inc.  (CIK 0001138724)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1138724/000149315226057043/0001493152-26-057043-index.htm)
+
+- **424B3** | T3 Defense Inc.  (DFNS, DFNSW)  (CIK 0001787518)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006125/0001185185-26-006125-index.htm)
+
+- **8-K** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057244/0001493152-26-057244-index.htm)
 
 - **485APOS** | JNL SERIES TRUST  (CIK 0000933691)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/933691/000093369126000566/0000933691-26-000566-index.htm)
@@ -50,6 +62,9 @@
 
 - **8-K** | Zapata Quantum, Inc.  (ZPTA, ZPTAW)  (CIK 0001843714)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1843714/000149315226056850/0001493152-26-056850-index.htm)
+
+- **424B3** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/0001493152-26-057215-index.htm)
 
 - **10-Q** | Cuentas Inc.  (CUEN)  (CIK 0001424657)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1424657/000121390026129658/0001213900-26-129658-index.htm)
@@ -104,6 +119,9 @@
 
 - **485BPOS** | ETF Opportunities Trust  (CIK 0001771146)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1771146/000177114626002524/0001771146-26-002524-index.htm)
+
+- **497K** | BlackRock ETF Trust  (CIK 0001761055)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1761055/000119312526501214/0001193125-26-501214-index.htm)
 
 - **497** | BlackRock ETF Trust  (CIK 0001761055)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1761055/000119312526499216/0001193125-26-499216-index.htm)
