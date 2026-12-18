@@ -12,6 +12,9 @@
 - **S-3ASR** | Grayscale Bitcoin Trust ETF  (GBTC)  (CIK 0001588489)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1588489/000119312526501270/0001193125-26-501270-index.htm)
 
+- **424B3** | Grayscale Bitcoin Trust ETF  (GBTC)  (CIK 0001588489)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1588489/000119312526501637/0001193125-26-501637-index.htm)
+
 - **S-4/A** | ENDRA Life Sciences Inc.  (NDRA)  (CIK 0001681682)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1681682/000119312526499567/0001193125-26-499567-index.htm)
 
@@ -66,8 +69,14 @@
 - **6-K** | Arqit Quantum Inc.  (ARQQ)  (CIK 0001859690)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1859690/000110465926138108/0001104659-26-138108-index.htm)
 
+- **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926138877/0001104659-26-138877-index.htm)
+
 - **6-K** | BTQ Technologies Corp.  (BTQ)  (CIK 0001821866)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1821866/000127956926001164/0001279569-26-001164-index.htm)
+
+- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/0001062993-26-006611-index.htm)
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006590/0001062993-26-006590-index.htm)
@@ -90,11 +99,17 @@
 - **485APOS** | iSHARES TRUST  (CIK 0001100663)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526499533/0001193125-26-499533-index.htm)
 
+- **N-4** | Symetra Life Insurance Co  (CIK 0001559495)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1559495/000155949526000071/0001559495-26-000071-index.htm)
+
 - **FWP** | BANK OF MONTREAL /CAN/  (BMO, AIQD, AIQU, BERZ, BNKD, BNKU, BRZD, BRZL, BULZ, CARD, CARU, DULL, FLYD, FLYU, FNGD, FNGO, FNGS)  (CIK 0000927971)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/927971/000183988226060669/0001839882-26-060669-index.htm)
 
 - **485BPOS** | Tidal Trust II  (CIK 0001924868)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1924868/000199937126027779/0001999371-26-027779-index.htm)
+
+- **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032810/0000894189-26-032810-index.htm)
 
 - **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032666/0000894189-26-032666-index.htm)
@@ -105,8 +120,17 @@
 - **18-K/A** | EUROPEAN INVESTMENT BANK  (CIK 0000033745)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/33745/000095015726001368/0000950157-26-001368-index.htm)
 
+- **253G2** | Elf Labs, Inc  (CIK 0002019817)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2019817/000149315226057277/0001493152-26-057277-index.htm)
+
 - **253G2** | Altivera Vision Inc.  (CIK 0002154249)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2154249/000149315226057196/0001493152-26-057196-index.htm)
+
+- **485BPOS** | VANGUARD SCOTTSDALE FUNDS  (CIK 0001021882)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1021882/000119312526502205/0001193125-26-502205-index.htm)
+
+- **485BPOS** | FORUM FUNDS  (CIK 0000315774)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/315774/000139834426021967/0001398344-26-021967-index.htm)
 
 - **485APOS** | Harbor ETF Trust  (CIK 0001860434)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526498703/0001193125-26-498703-index.htm)
