@@ -21,6 +21,9 @@
 - **10-Q** | Sports Entertainment Gaming Global Corp  (SEGG)  (CIK 0001673481)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1673481/000149315226056963/0001493152-26-056963-index.htm)
 
+- **S-4** | Onconetix, Inc.  (ONCO)  (CIK 0001782107)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1782107/000121390026130849/0001213900-26-130849-index.htm)
+
 - **PREM14C** | Global Arena Holding, Inc.  (CIK 0001138724)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1138724/000149315226057043/0001493152-26-057043-index.htm)
 
@@ -33,6 +36,9 @@
 - **425** | Sono Group N.V.  (SSM)  (CIK 0001840416)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1840416/000117184326008090/0001171843-26-008090-index.htm)
 
+- **8-K** | ALPHA MODUS HOLDINGS, INC.  (AMOD, AMODW)  (CIK 0001862463)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1862463/000149315226057383/0001493152-26-057383-index.htm)
+
 - **8-K** | Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)  (CIK 0001050446)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/0001193125-26-498519-index.htm)
 
@@ -41,6 +47,12 @@
 
 - **424B3** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/0001493152-26-057215-index.htm)
+
+- **424B3** | Morgan Stanley Ethereum Trust  (MSSE)  (CIK 0002103976)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm)
+
+- **424B3** | Morgan Stanley Solana Trust  (MSOL)  (CIK 0002103547)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2103547/000110465926139074/0001104659-26-139074-index.htm)
 
 - **N-14 8C/A** | Blue Owl Credit Income Corp.  (CIK 0001812554)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1812554/000162828026079948/0001628280-26-079948-index.htm)
@@ -79,10 +91,16 @@
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/0001062993-26-006611-index.htm)
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006613/0001062993-26-006613-index.htm)
+
+- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006590/0001062993-26-006590-index.htm)
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006571/0001062993-26-006571-index.htm)
+
+- **1-A/A** | TV Channels Network Inc.  (TVCN)  (CIK 0001952670)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1952670/000195267026000028/0001952670-26-000028-index.htm)
 
 - **497K** | BlackRock ETF Trust  (CIK 0001761055)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1761055/000119312526501214/0001193125-26-501214-index.htm)
@@ -101,6 +119,9 @@
 
 - **N-4** | Symetra Life Insurance Co  (CIK 0001559495)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1559495/000155949526000071/0001559495-26-000071-index.htm)
+
+- **485BPOS** | AMERICAN BEACON SELECT FUNDS  (CIK 0001096012)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1096012/000113322826015344/0001133228-26-015344-index.htm)
 
 - **FWP** | BANK OF MONTREAL /CAN/  (BMO, AIQD, AIQU, BERZ, BNKD, BNKU, BRZD, BRZL, BULZ, CARD, CARU, DULL, FLYD, FLYU, FNGD, FNGO, FNGS)  (CIK 0000927971)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/927971/000183988226060669/0001839882-26-060669-index.htm)
