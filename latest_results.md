@@ -33,6 +33,30 @@
 - **485BPOS** | DBX ETF TRUST  (CIK 0001503123)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1503123/000008805326000979/0000088053-26-000979-index.htm)
 
+- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503203/0001193125-26-503203-index.htm)
+
+- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503202/0001193125-26-503202-index.htm)
+
+- **8-K** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503187/0001193125-26-503187-index.htm)
+
+- **8-K** | POWERCOMPUTE, INC.  (PWCM)  (CIK 0001640384)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1640384/000119312526503276/0001193125-26-503276-index.htm)
+
+- **8-K** | Sono Group N.V.  (SSM)  (CIK 0001840416)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1840416/000117184326008167/0001171843-26-008167-index.htm)
+
+- **8-K** | ALPHA MODUS HOLDINGS, INC.  (AMOD, AMODW)  (CIK 0001862463)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1862463/000149315226057383/0001493152-26-057383-index.htm)
+
+- **8-K** | Zoned Properties, Inc.  (ZDPY)  (CIK 0001279620)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1279620/000121390026130908/0001213900-26-130908-index.htm)
+
+- **424B3** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/0001493152-26-057215-index.htm)
+
 - **424B3** | Morgan Stanley Ethereum Trust  (MSSE)  (CIK 0002103976)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2103976/000110465926139076/0001104659-26-139076-index.htm)
 
@@ -69,6 +93,9 @@
 - **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026130905/0001213900-26-130905-index.htm)
 
+- **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926138877/0001104659-26-138877-index.htm)
+
 - **485APOS** | Six Circles Trust  (CIK 0001724826)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1724826/000119312526503178/0001193125-26-503178-index.htm)
 
@@ -96,32 +123,23 @@
 - **FWP** | BANK OF MONTREAL /CAN/  (BMO, AIQD, AIQU, BERZ, BNKD, BNKU, BRZD, BRZL, BULZ, CARD, CARU, DULL, FLYD, FLYU, FNGD, FNGO, FNGS)  (CIK 0000927971)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/927971/000183988226060669/0001839882-26-060669-index.htm)
 
-- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503203/0001193125-26-503203-index.htm)
+- **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032810/0000894189-26-032810-index.htm)
 
-- **6-K** | Canaan Inc.  (CAN)  (CIK 0001780652)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1780652/000110465926138877/0001104659-26-138877-index.htm)
+- **18-K/A** | EUROPEAN INVESTMENT BANK  (CIK 0000033745)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/33745/000095015726001368/0000950157-26-001368-index.htm)
 
-- **424B3** | Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1889123/000119312526503202/0001193125-26-503202-index.htm)
+- **253G2** | Elf Labs, Inc  (CIK 0002019817)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2019817/000149315226057277/0001493152-26-057277-index.htm)
 
-- **424B3** | Soluna Holdings, Inc  (SLNH, SLNHP)  (CIK 0000064463)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/64463/000149315226057215/0001493152-26-057215-index.htm)
+- **253G2** | Altivera Vision Inc.  (CIK 0002154249)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2154249/000149315226057196/0001493152-26-057196-index.htm)
 
 - **485BPOS** | VANGUARD SCOTTSDALE FUNDS  (CIK 0001021882)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1021882/000119312526502205/0001193125-26-502205-index.htm)
 
 - **485BPOS** | FORUM FUNDS  (CIK 0000315774)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/315774/000139834426021967/0001398344-26-021967-index.htm)
-
-- **485APOS** | Manager Directed Portfolios  (CIK 0001359057)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1359057/000089418926032810/0000894189-26-032810-index.htm)
-
-- **8-K** | POWERCOMPUTE, INC.  (PWCM)  (CIK 0001640384)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1640384/000119312526503276/0001193125-26-503276-index.htm)
-
-- **8-K** | Sono Group N.V.  (SSM)  (CIK 0001840416)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1840416/000117184326008167/0001171843-26-008167-index.htm)
 
 - **485APOS** | WisdomTree Trust  (CIK 0001350487)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1350487/000121465926015554/0001214659-26-015554-index.htm)
