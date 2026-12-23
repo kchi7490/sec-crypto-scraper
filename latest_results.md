@@ -15,6 +15,12 @@
 - **8-K** | DeFi Development Corp.  (CHAD, DFDV, DFDVW, DFUKF)  (CIK 0001805526)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1805526/000180552626000220/0001805526-26-000220-index.htm)
 
+- **10-K** | SRX Global Inc.  (SRXH)  (CIK 0001471727)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1471727/000149315226057964/0001493152-26-057964-index.htm)
+
+- **20-F** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/0001104659-26-140239-index.htm)
+
 - **8-K** | Datavault AI Inc.  (DVLT)  (CIK 0001682149)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1682149/000110465926139813/0001104659-26-139813-index.htm)
 
@@ -47,6 +53,9 @@
 
 - **DEF 14A** | FRANKLIN TEMPLETON INC  (BEN)  (CIK 0000038777)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/38777/000114036126049254/0001140361-26-049254-index.htm)
+
+- **S-1/A** | EvoAir Holdings Inc.  (EVOH)  (CIK 0001700844)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm)
 
 - **497** | SELECT SECTOR SPDR TRUST  (CIK 0001064641)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1064641/000119312526506955/0001193125-26-506955-index.htm)
@@ -90,6 +99,9 @@
 - **424B5** | SUNation Energy, Inc.  (SUNE)  (CIK 0000022701)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/22701/000121390026132000/0001213900-26-132000-index.htm)
 
+- **485APOS** | 1290 Funds  (CIK 0001605941)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1605941/000119312526507708/0001193125-26-507708-index.htm)
+
 - **8-K** | BTCS Inc.  (BTCS)  (CIK 0001436229)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1436229/000149315226057585/0001493152-26-057585-index.htm)
 
@@ -123,6 +135,9 @@
 - **6-K** | NIP Group Inc.  (NIPG)  (CIK 0001966233)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1966233/000149315226057530/0001493152-26-057530-index.htm)
 
+- **6-K** | DDC Enterprise Ltd  (DDC)  (CIK 0001808110)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1808110/000121390026132125/0001213900-26-132125-index.htm)
+
 - **6-K** | Prenetics Global Ltd  (PRE, PRENW)  (CIK 0001876431)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1876431/000162828026080711/0001628280-26-080711-index.htm)
 
@@ -131,6 +146,9 @@
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006624/0001062993-26-006624-index.htm)
+
+- **40-17G** | CYBER HORNET TRUST  (CIK 0001345125)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1345125/000199937126028428/0001999371-26-028428-index.htm)
 
 - **485BPOS** | AMERICAN BEACON FUNDS  (CIK 0000809593)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/809593/000113322826015619/0001133228-26-015619-index.htm)
@@ -141,8 +159,8 @@
 - **AW** | Bitwise Solana Staking ETF  (BSOL)  (CIK 0002045872)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2045872/000121390026131839/0001213900-26-131839-index.htm)
 
-- **1-A POS** | MODE MOBILE, INC.  (CIK 0001748441)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1748441/000149315226057853/0001493152-26-057853-index.htm)
+- **485BPOS** | Eaton Vance Growth Trust  (CIK 0000102816)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/102816/000113322826015672/0001133228-26-015672-index.htm)
 
 - **485BPOS** | ALLSPRING FUNDS TRUST  (CIK 0001081400)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1081400/000108140026000629/0001081400-26-000629-index.htm)
@@ -150,6 +168,27 @@
 - **485BPOS** | ALLSPRING EXCHANGE-TRADED FUNDS TRUST  (CIK 0001611331)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1611331/000161133126000064/0001611331-26-000064-index.htm)
 
+- **485BPOS** | ALLSPRING FUNDS TRUST  (CIK 0001081400)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1081400/000108140026000632/0001081400-26-000632-index.htm)
+
+- **1-A POS** | MODE MOBILE, INC.  (CIK 0001748441)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1748441/000149315226057853/0001493152-26-057853-index.htm)
+
+- **485BPOS** | LEGG MASON PARTNERS MONEY MARKET TRUST  (CIK 0000747576)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/747576/000119312526507864/0001193125-26-507864-index.htm)
+
+- **485BPOS** | LEGG MASON PARTNERS INSTITUTIONAL TRUST  (CIK 0000889512)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/889512/000119312526507858/0001193125-26-507858-index.htm)
+
+- **N-CSR** | T. Rowe Price Summit Municipal Funds, Inc.  (CIK 0000912029)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/912029/000119312526507556/0001193125-26-507556-index.htm)
+
+- **NPORT-P** | T. Rowe Price Summit Municipal Funds, Inc.  (CIK 0000912029)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/912029/000109926326012379/0001099263-26-012379-index.htm)
+
 - **SC TO-I/A** | BTCS Inc.  (BTCS)  (CIK 0001436229)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1436229/000149315226057789/0001493152-26-057789-index.htm)
+
+- **10-Q** | RHINO BITCOIN INC.  (RHNO)  (CIK 0001785493)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1785493/000149315226057950/0001493152-26-057950-index.htm)
 
