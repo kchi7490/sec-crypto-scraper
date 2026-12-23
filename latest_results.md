@@ -141,14 +141,14 @@
 - **AW** | Bitwise Solana Staking ETF  (BSOL)  (CIK 0002045872)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2045872/000121390026131839/0001213900-26-131839-index.htm)
 
+- **1-A POS** | MODE MOBILE, INC.  (CIK 0001748441)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1748441/000149315226057853/0001493152-26-057853-index.htm)
+
 - **485BPOS** | ALLSPRING FUNDS TRUST  (CIK 0001081400)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1081400/000108140026000629/0001081400-26-000629-index.htm)
 
 - **485BPOS** | ALLSPRING EXCHANGE-TRADED FUNDS TRUST  (CIK 0001611331)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1611331/000161133126000064/0001611331-26-000064-index.htm)
-
-- **1-A POS** | MODE MOBILE, INC.  (CIK 0001748441)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1748441/000149315226057853/0001493152-26-057853-index.htm)
 
 - **SC TO-I/A** | BTCS Inc.  (BTCS)  (CIK 0001436229)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1436229/000149315226057789/0001493152-26-057789-index.htm)
