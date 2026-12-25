@@ -39,18 +39,6 @@
 - **S-1/A** | EvoAir Holdings Inc.  (EVOH)  (CIK 0001700844)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm)
 
-- **8-K** | SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm)
-
-- **8-K** | Big Digital Energy, Inc.  (BGDE)  (CIK 0001218683)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1218683/000121390026132529/0001213900-26-132529-index.htm)
-
-- **POS AM** | McCarthy Finney, Inc.  (MCFN)  (CIK 0002131882)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2131882/000168316826009772/0001683168-26-009772-index.htm)
-
-- **485APOS** | 1290 Funds  (CIK 0001605941)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1605941/000119312526507708/0001193125-26-507708-index.htm)
-
 - **S-3/A** | Grayscale Ethereum Staking Mini ETF  (ETH)  (CIK 0002020455)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2020455/000119312526508558/0001193125-26-508558-index.htm)
 
@@ -78,17 +66,14 @@
 - **10-K/A** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000098/0001726978-26-000098-index.htm)
 
-- **6-K** | Solmate Infrastructure PLC  (SLMT)  (CIK 0001939965)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1939965/000121390026132454/0001213900-26-132454-index.htm)
-
 - **F-1/A** | Zeta Network Group  (ZNB)  (CIK 0001747661)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1747661/000121390026132626/0001213900-26-132626-index.htm)
 
-- **6-K** | Bitdeer Technologies Group  (BTDR)  (CIK 0001899123)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/0001213900-26-132446-index.htm)
-
 - **6-K** | DDC Enterprise Ltd  (DDC)  (CIK 0001808110)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1808110/000121390026132125/0001213900-26-132125-index.htm)
+
+- **6-K** | Bitdeer Technologies Group  (BTDR)  (CIK 0001899123)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/0001213900-26-132446-index.htm)
 
 - **424B2** | BARCLAYS BANK PLC  (DJP, GRN, VXX, VXZ, ATMP, GBUG, TAPR, BWVTF, JJETF)  (CIK 0000312070)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/312070/000095010326019723/0000950103-26-019723-index.htm)
@@ -96,23 +81,26 @@
 - **485BPOS** | THOR Financial Technologies Trust  (CIK 0001924447)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1924447/000158064226008624/0001580642-26-008624-index.htm)
 
+- **485APOS** | 1290 Funds  (CIK 0001605941)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1605941/000119312526507708/0001193125-26-507708-index.htm)
+
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006683/0001062993-26-006683-index.htm)
+
+- **6-K** | Solmate Infrastructure PLC  (SLMT)  (CIK 0001939965)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1939965/000121390026132454/0001213900-26-132454-index.htm)
+
+- **1-U** | Naoris Quantum Protocol Inc.  (CIK 0002145466)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2145466/000121390026132578/0001213900-26-132578-index.htm)
+
+- **8-K** | SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm)
 
 - **40-17G** | CYBER HORNET TRUST  (CIK 0001345125)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1345125/000199937126028428/0001999371-26-028428-index.htm)
 
-- **485APOS** | PACIFIC LIFE INSURANCE CO  (CIK 0001080429)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1080429/000110465926140512/0001104659-26-140512-index.htm)
-
-- **485APOS** | iSHARES TRUST  (CIK 0001100663)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526508739/0001193125-26-508739-index.htm)
-
-- **485APOS** | iShares U.S. ETF Trust  (CIK 0001524513)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1524513/000119312526508705/0001193125-26-508705-index.htm)
-
-- **1-U** | Naoris Quantum Protocol Inc.  (CIK 0002145466)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2145466/000121390026132578/0001213900-26-132578-index.htm)
+- **POS AM** | McCarthy Finney, Inc.  (MCFN)  (CIK 0002131882)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2131882/000168316826009772/0001683168-26-009772-index.htm)
 
 - **485BPOS** | Eaton Vance Growth Trust  (CIK 0000102816)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/102816/000113322826015672/0001133228-26-015672-index.htm)
@@ -131,6 +119,12 @@
 
 - **485BPOS** | LEGG MASON PARTNERS INSTITUTIONAL TRUST  (CIK 0000889512)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/889512/000119312526507858/0001193125-26-507858-index.htm)
+
+- **485APOS** | iSHARES TRUST  (CIK 0001100663)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526508739/0001193125-26-508739-index.htm)
+
+- **485APOS** | iShares U.S. ETF Trust  (CIK 0001524513)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1524513/000119312526508705/0001193125-26-508705-index.htm)
 
 - **485APOS** | Roundhill ETF Trust  (CIK 0001976517)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1976517/000139834426022213/0001398344-26-022213-index.htm)
