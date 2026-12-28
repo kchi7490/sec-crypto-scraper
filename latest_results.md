@@ -1,155 +1,23 @@
 ## 📁 Other Filings
 
-- **10-K** | SRX Global Inc.  (SRXH)  (CIK 0001471727)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1471727/000149315226057964/0001493152-26-057964-index.htm)
+- **8-K** | BITMINE IMMERSION TECHNOLOGIES, INC.  (BMNP, BMNR)  (CIK 0001829311)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1829311/000149315226058342/0001493152-26-058342-index.htm)
 
-- **POS AM** | Bitwise Solana Staking ETF  (BSOL)  (CIK 0002045872)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2045872/000121390026132404/0001213900-26-132404-index.htm)
+- **S-1** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/0001185185-26-006231-index.htm)
 
-- **8-K** | SRX Global Inc.  (SRXH)  (CIK 0001471727)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm)
+- **S-1** | T3 Defense Inc.  (DFNS, DFNSW)  (CIK 0001787518)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm)
 
-- **S-1/A** | Winklevoss Zcash ETF  (WINK)  (CIK 0002158471)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2158471/000110465926140643/0001104659-26-140643-index.htm)
+- **N-CSRS** | Franklin Federal Tax Free Income Fund  (CIK 0000357310)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/357310/000113322826015832/0001133228-26-015832-index.htm)
 
-- **20-F** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000110465926140239/0001104659-26-140239-index.htm)
+- **485BPOS** | BNY MELLON MUNICIPAL FUNDS, INC.  (CIK 0000878092)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/878092/000003014626000542/0000030146-26-000542-index.htm)
 
-- **10-Q** | AIAI Holdings Corp  (AIAI)  (CIK 0002096362)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2096362/000149315226058213/0001493152-26-058213-index.htm)
+- **485BPOS** | BNY Mellon Advantage Funds, Inc.  (CIK 0000914775)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/914775/000003014626000543/0000030146-26-000543-index.htm)
 
-- **424B5** | FG Communities Holdings Inc.  (FGC, FGCPP)  (CIK 0001591890)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1591890/000149315226058183/0001493152-26-058183-index.htm)
-
-- **485APOS** | ETF Opportunities Trust  (CIK 0001771146)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1771146/000177114626002614/0001771146-26-002614-index.htm)
-
-- **10-K** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026132459/0001213900-26-132459-index.htm)
-
-- **424B3** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026132602/0001213900-26-132602-index.htm)
-
-- **253G2** | Naoris Quantum Protocol Inc.  (CIK 0002145466)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2145466/000121390026132527/0001213900-26-132527-index.htm)
-
-- **S-1/A** | Onfolio Holdings, Inc  (ONFO, ONFOP, ONFOW)  (CIK 0001825452)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1825452/000121390026132479/0001213900-26-132479-index.htm)
-
-- **S-1/A** | EvoAir Holdings Inc.  (EVOH)  (CIK 0001700844)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1700844/000149315226057960/0001493152-26-057960-index.htm)
-
-- **S-3/A** | Grayscale Ethereum Staking Mini ETF  (ETH)  (CIK 0002020455)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2020455/000119312526508558/0001193125-26-508558-index.htm)
-
-- **8-K** | Bit Digital, Inc  (BTBT)  (CIK 0001710350)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1710350/000121390026132535/0001213900-26-132535-index.htm)
-
-- **8-K** | UPEXI, INC.  (UPXI)  (CIK 0001775194)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1775194/000147793226007708/0001477932-26-007708-index.htm)
-
-- **8-K** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm)
-
-- **8-K/A** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000095/0001726978-26-000095-index.htm)
-
-- **424B5** | NewGen Global Ltd  (NIVF, NIVFW)  (CIK 0001981662)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1981662/000121390026132634/0001213900-26-132634-index.htm)
-
-- **8-K/A** | nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2167696/000153949726003412/0001539497-26-003412-index.htm)
-
-- **10-Q** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000101/0001726978-26-000101-index.htm)
-
-- **10-K/A** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000098/0001726978-26-000098-index.htm)
-
-- **F-1/A** | Zeta Network Group  (ZNB)  (CIK 0001747661)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1747661/000121390026132626/0001213900-26-132626-index.htm)
-
-- **6-K** | DDC Enterprise Ltd  (DDC)  (CIK 0001808110)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1808110/000121390026132125/0001213900-26-132125-index.htm)
-
-- **6-K** | Bitdeer Technologies Group  (BTDR)  (CIK 0001899123)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1899123/000121390026132446/0001213900-26-132446-index.htm)
-
-- **424B2** | BARCLAYS BANK PLC  (DJP, GRN, VXX, VXZ, ATMP, GBUG, TAPR, BWVTF, JJETF)  (CIK 0000312070)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/312070/000095010326019723/0000950103-26-019723-index.htm)
-
-- **485BPOS** | THOR Financial Technologies Trust  (CIK 0001924447)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1924447/000158064226008624/0001580642-26-008624-index.htm)
-
-- **485APOS** | 1290 Funds  (CIK 0001605941)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1605941/000119312526507708/0001193125-26-507708-index.htm)
-
-- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006683/0001062993-26-006683-index.htm)
-
-- **6-K** | Solmate Infrastructure PLC  (SLMT)  (CIK 0001939965)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1939965/000121390026132454/0001213900-26-132454-index.htm)
-
-- **1-U** | Naoris Quantum Protocol Inc.  (CIK 0002145466)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2145466/000121390026132578/0001213900-26-132578-index.htm)
-
-- **8-K** | SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1425355/000114036126049475/0001140361-26-049475-index.htm)
-
-- **40-17G** | CYBER HORNET TRUST  (CIK 0001345125)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1345125/000199937126028428/0001999371-26-028428-index.htm)
-
-- **POS AM** | McCarthy Finney, Inc.  (MCFN)  (CIK 0002131882)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2131882/000168316826009772/0001683168-26-009772-index.htm)
-
-- **485BPOS** | Eaton Vance Growth Trust  (CIK 0000102816)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/102816/000113322826015672/0001133228-26-015672-index.htm)
-
-- **485BPOS** | Eaton Vance Municipals Trust  (CIK 0000778365)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/778365/000113322826015680/0001133228-26-015680-index.htm)
-
-- **485BPOS** | ALLSPRING FUNDS TRUST  (CIK 0001081400)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1081400/000108140026000632/0001081400-26-000632-index.htm)
-
-- **485BPOS** | PRINCIPAL FUNDS, INC.  (CIK 0000898745)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/898745/000089874526001325/0000898745-26-001325-index.htm)
-
-- **485BPOS** | LEGG MASON PARTNERS MONEY MARKET TRUST  (CIK 0000747576)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/747576/000119312526507864/0001193125-26-507864-index.htm)
-
-- **485BPOS** | LEGG MASON PARTNERS INSTITUTIONAL TRUST  (CIK 0000889512)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/889512/000119312526507858/0001193125-26-507858-index.htm)
-
-- **485APOS** | iSHARES TRUST  (CIK 0001100663)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526508739/0001193125-26-508739-index.htm)
-
-- **485APOS** | iShares U.S. ETF Trust  (CIK 0001524513)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1524513/000119312526508705/0001193125-26-508705-index.htm)
-
-- **485APOS** | Roundhill ETF Trust  (CIK 0001976517)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1976517/000139834426022213/0001398344-26-022213-index.htm)
-
-- **485APOS** | Roundhill ETF Trust  (CIK 0001976517)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1976517/000139834426022192/0001398344-26-022192-index.htm)
-
-- **N-CSR** | T. Rowe Price Summit Municipal Funds, Inc.  (CIK 0000912029)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/912029/000119312526507556/0001193125-26-507556-index.htm)
-
-- **NPORT-P** | T. Rowe Price Summit Municipal Funds, Inc.  (CIK 0000912029)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/912029/000109926326012379/0001099263-26-012379-index.htm)
-
-- **10-Q** | SPARTA COMMERCIAL SERVICES, INC.  (SRCO)  (CIK 0000318299)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/318299/000149315226058237/0001493152-26-058237-index.htm)
-
-- **424B2** | CITIGROUP INC  (C, C-PN, C-PR, DWTS, UWTU)  (CIK 0000831001)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326019715/0000950103-26-019715-index.htm)
-
-- **10-Q/A** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000099/0001726978-26-000099-index.htm)
-
-- **10-Q/A** | Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1726978/000172697826000100/0001726978-26-000100-index.htm)
-
-- **10-Q** | RHINO BITCOIN INC.  (RHNO)  (CIK 0001785493)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1785493/000149315226057950/0001493152-26-057950-index.htm)
+- **8-K** | Strive, Inc.  (ASST, SATA, SATS)  (CIK 0001920406)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/0001628280-26-081212-index.htm)
 
