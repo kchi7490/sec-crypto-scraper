@@ -6,8 +6,35 @@
 - **424B5** | UPEXI, INC.  (UPXI)  (CIK 0001775194)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1775194/000147793226007773/0001477932-26-007773-index.htm)
 
+- **424B3** | 21Shares Solana Staking ETF  (TSOL)  (CIK 0002028834)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/0001213900-26-133583-index.htm)
+
+- **424B3** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026133588/0001213900-26-133588-index.htm)
+
 - **S-1** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006231/0001185185-26-006231-index.htm)
+
+- **S-1/A** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/0001185185-26-006276-index.htm)
+
+- **8-K** | 21Shares Solana Staking ETF  (TSOL)  (CIK 0002028834)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm)
+
+- **8-K** | 21Shares Ethereum Staking ETF  (TETH)  (CIK 0001992508)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/0001213900-26-133562-index.htm)
+
+- **8-K** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/0001213900-26-133586-index.htm)
+
+- **8-K** | Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1868419/000149315226058595/0001493152-26-058595-index.htm)
+
+- **10-K** | CEMTREX INC  (CETX, CETXP)  (CIK 0001435064)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1435064/000143774926040852/0001437749-26-040852-index.htm)
+
+- **424B5** | OpenWorld, Inc.  (OPNW)  (CIK 0001104038)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1104038/000121465926015873/0001214659-26-015873-index.htm)
 
 - **424B3** | 21Shares Sui Staking ETF  (TSUI)  (CIK 0002061626)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm)
@@ -20,6 +47,18 @@
 
 - **S-1** | T3 Defense Inc.  (DFNS, DFNSW)  (CIK 0001787518)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm)
+
+- **424B3** | Grayscale Bitcoin Trust ETF  (GBTC)  (CIK 0001588489)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1588489/000119312526513522/0001193125-26-513522-index.htm)
+
+- **424B3** | Grayscale Ethereum Staking Mini ETF  (ETH)  (CIK 0002020455)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2020455/000119312526513517/0001193125-26-513517-index.htm)
+
+- **10-K** | CIMG Inc.  (CIMG)  (CIK 0001527613)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1527613/000149315226058619/0001493152-26-058619-index.htm)
+
+- **40-F** | Bitzero Holdings Inc.  (AIBZ)  (CIK 0002100457)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2100457/000106299326006697/0001062993-26-006697-index.htm)
 
 - **S-1/A** | DMINT, Inc.  (CIK 0001996450)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm)
@@ -57,20 +96,35 @@
 - **497** | MUTUAL FUND SERIES TRUST  (CIK 0001355064)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1355064/000158064226008715/0001580642-26-008715-index.htm)
 
+- **6-K** | Argo Blockchain Plc  (ARBK)  (CIK 0001841675)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1841675/000119312526513670/0001193125-26-513670-index.htm)
+
 - **6-K** | Solmate Infrastructure PLC  (SLMT)  (CIK 0001939965)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1939965/000121390026133089/0001213900-26-133089-index.htm)
 
 - **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026133357/0001213900-26-133357-index.htm)
 
-- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006692/0001062993-26-006692-index.htm)
+- **485BPOS** | MORGAN STANLEY PATHWAY FUNDS  (CIK 0000875186)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/875186/000119312526513192/0001193125-26-513192-index.htm)
 
-- **485BPOS** | FIDELITY COVINGTON TRUST  (CIK 0000945908)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/945908/000094590826000637/0000945908-26-000637-index.htm)
+- **1-A POS** | Immersed Inc.  (CIK 0001817417)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1817417/000110465926141391/0001104659-26-141391-index.htm)
+
+- **10-D** | Wells Fargo Commercial Mortgage Trust 2020-C58  (CIK 0001827054)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1827054/000188852426023798/0001888524-26-023798-index.htm)
 
 - **N-CSRS** | Franklin Federal Tax Free Income Fund  (CIK 0000357310)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/357310/000113322826015832/0001133228-26-015832-index.htm)
+
+- **8-K/A** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003424/0001539497-26-003424-index.htm)
+
+- **497** | BNY Mellon Absolute Insight Funds, Inc.  (CIK 0001635295)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1635295/000003014626000555/0000030146-26-000555-index.htm)
+
+- **497** | BNY Mellon Advantage Funds, Inc.  (CIK 0000914775)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/914775/000003014626000554/0000030146-26-000554-index.htm)
 
 - **485BPOS** | BNY MELLON MUNICIPAL FUNDS, INC.  (CIK 0000878092)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/878092/000003014626000542/0000030146-26-000542-index.htm)
@@ -83,4 +137,7 @@
 
 - **424B2** | CITIGROUP INC  (C, C-PN, C-PR, DWTS, UWTU)  (CIK 0000831001)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326019842/0000950103-26-019842-index.htm)
+
+- **485BPOS** | WisdomTree Trust  (CIK 0001350487)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1350487/000121465926015884/0001214659-26-015884-index.htm)
 
