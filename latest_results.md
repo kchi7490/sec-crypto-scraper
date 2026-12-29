@@ -18,6 +18,18 @@
 - **S-1** | T3 Defense Inc.  (DFNS, DFNSW)  (CIK 0001787518)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm)
 
+- **8-K** | Strategy Inc  (MSTR, STRC, STRD, STRF, STRK)  (CIK 0001050446)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/0001193125-26-509243-index.htm)
+
+- **8-K** | Strive, Inc.  (ASST, SATA, SATS)  (CIK 0001920406)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1920406/000162828026081212/0001628280-26-081212-index.htm)
+
+- **8-K** | KULR Technology Group, Inc.  (KULR)  (CIK 0001662684)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/0001104659-26-141005-index.htm)
+
+- **8-K** | Superplanet, Inc.  (SUPA)  (CIK 0001621672)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1621672/000143774926040752/0001437749-26-040752-index.htm)
+
 - **6-K** | Solmate Infrastructure PLC  (SLMT)  (CIK 0001939965)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1939965/000121390026133089/0001213900-26-133089-index.htm)
 
@@ -35,7 +47,4 @@
 
 - **424B2** | CITIGROUP INC  (C, C-PN, C-PR, DWTS, UWTU)  (CIK 0000831001)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326019842/0000950103-26-019842-index.htm)
-
-- **8-K** | KULR Technology Group, Inc.  (KULR)  (CIK 0001662684)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1662684/000110465926141005/0001104659-26-141005-index.htm)
 
