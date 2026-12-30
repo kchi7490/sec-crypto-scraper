@@ -30,6 +30,9 @@
 - **8-K** | Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1868419/000149315226058595/0001493152-26-058595-index.htm)
 
+- **424B3** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006294/0001185185-26-006294-index.htm)
+
 - **10-K** | CEMTREX INC  (CETX, CETXP)  (CIK 0001435064)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1435064/000143774926040852/0001437749-26-040852-index.htm)
 
@@ -56,6 +59,9 @@
 
 - **10-K** | CIMG Inc.  (CIMG)  (CIK 0001527613)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1527613/000149315226058619/0001493152-26-058619-index.htm)
+
+- **DEFM14C** | Global Arena Holding, Inc.  (GAHC)  (CIK 0001138724)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1138724/000149315226058711/0001493152-26-058711-index.htm)
 
 - **40-F** | Bitzero Holdings Inc.  (AIBZ)  (CIK 0002100457)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2100457/000106299326006697/0001062993-26-006697-index.htm)
@@ -102,6 +108,9 @@
 - **8-K/A** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003424/0001539497-26-003424-index.htm)
 
+- **8-K** | BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2168148/000153949726003434/0001539497-26-003434-index.htm)
+
 - **6-K** | Argo Blockchain Plc  (ARBK)  (CIK 0001841675)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1841675/000119312526513670/0001193125-26-513670-index.htm)
 
@@ -113,6 +122,9 @@
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006692/0001062993-26-006692-index.htm)
+
+- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006707/0001062993-26-006707-index.htm)
 
 - **485BPOS** | FIDELITY COVINGTON TRUST  (CIK 0000945908)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/945908/000094590826000637/0000945908-26-000637-index.htm)
@@ -129,8 +141,8 @@
 - **N-CSRS** | Franklin Federal Tax Free Income Fund  (CIK 0000357310)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/357310/000113322826015832/0001133228-26-015832-index.htm)
 
-- **485BPOS** | Harbor ETF Trust  (CIK 0001860434)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526512540/0001193125-26-512540-index.htm)
+- **6-K** | AIOS Tech Inc.  (AIOS)  (CIK 0001603993)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1603993/000121390026133840/0001213900-26-133840-index.htm)
 
 - **497** | BNY Mellon Absolute Insight Funds, Inc.  (CIK 0001635295)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1635295/000003014626000555/0000030146-26-000555-index.htm)
@@ -143,6 +155,9 @@
 
 - **485BPOS** | BNY Mellon Advantage Funds, Inc.  (CIK 0000914775)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/914775/000003014626000543/0000030146-26-000543-index.htm)
+
+- **485BPOS** | Harbor ETF Trust  (CIK 0001860434)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526512540/0001193125-26-512540-index.htm)
 
 - **424B2** | CITIGROUP INC  (C, C-PN, C-PR, DWTS, UWTU)  (CIK 0000831001)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326019842/0000950103-26-019842-index.htm)
