@@ -96,6 +96,12 @@
 - **497** | MUTUAL FUND SERIES TRUST  (CIK 0001355064)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1355064/000158064226008715/0001580642-26-008715-index.htm)
 
+- **8-K** | Canary Marinade Solana ETF  (SOLC)  (CIK 0002041869)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2041869/000199937126028748/0001999371-26-028748-index.htm)
+
+- **8-K/A** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003424/0001539497-26-003424-index.htm)
+
 - **6-K** | Argo Blockchain Plc  (ARBK)  (CIK 0001841675)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1841675/000119312526513670/0001193125-26-513670-index.htm)
 
@@ -104,6 +110,12 @@
 
 - **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026133357/0001213900-26-133357-index.htm)
+
+- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006692/0001062993-26-006692-index.htm)
+
+- **485BPOS** | FIDELITY COVINGTON TRUST  (CIK 0000945908)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/945908/000094590826000637/0000945908-26-000637-index.htm)
 
 - **485BPOS** | MORGAN STANLEY PATHWAY FUNDS  (CIK 0000875186)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/875186/000119312526513192/0001193125-26-513192-index.htm)
@@ -116,9 +128,6 @@
 
 - **N-CSRS** | Franklin Federal Tax Free Income Fund  (CIK 0000357310)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/357310/000113322826015832/0001133228-26-015832-index.htm)
-
-- **8-K/A** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003424/0001539497-26-003424-index.htm)
 
 - **497** | BNY Mellon Absolute Insight Funds, Inc.  (CIK 0001635295)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1635295/000003014626000555/0000030146-26-000555-index.htm)
