@@ -78,6 +78,12 @@
 - **F-1** | Elong Power Holding Ltd.  (ELPW)  (CIK 0002015691)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/0001493152-26-058548-index.htm)
 
+- **8-K** | Teucrium Commodity Trust  (BTCK, CANE, CORN, SOYB, TAGS, WEAT)  (CIK 0001471824)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/0001999371-26-028663-index.htm)
+
+- **S-4/A** | Berto Acquisition Corp.  (TACO, TACOU, TACOW)  (CIK 0002033122)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2033122/000182912626013871/0001829126-26-013871-index.htm)
+
 - **497** | MUTUAL FUND SERIES TRUST  (CIK 0001355064)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1355064/000158064226008715/0001580642-26-008715-index.htm)
 
@@ -99,6 +105,9 @@
 - **6-K** | Argo Blockchain Plc  (ARBK)  (CIK 0001841675)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1841675/000119312526513670/0001193125-26-513670-index.htm)
 
+- **6-K** | SOLAI Ltd  (SLAIY)  (CIK 0001517496)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1517496/000110465926141798/0001104659-26-141798-index.htm)
+
 - **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026133357/0001213900-26-133357-index.htm)
 
@@ -107,6 +116,12 @@
 
 - **6-K** | AIOS Tech Inc.  (AIOS)  (CIK 0001603993)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1603993/000121390026133840/0001213900-26-133840-index.htm)
+
+- **6-K** | Medirom Healthcare Technologies Inc.  (MRM)  (CIK 0001819704)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1819704/000119312526515649/0001193125-26-515649-index.htm)
+
+- **6-K** | The9 LTD  (NCTY)  (CIK 0001296774)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1296774/000110465926141817/0001104659-26-141817-index.htm)
 
 - **6-K** | AsiaStrategy  (SORA)  (CIK 0002033515)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2033515/000121390026134032/0001213900-26-134032-index.htm)
@@ -132,9 +147,6 @@
 - **485BPOS** | MORGAN STANLEY PATHWAY FUNDS  (CIK 0000875186)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/875186/000119312526513192/0001193125-26-513192-index.htm)
 
-- **S-4/A** | Berto Acquisition Corp.  (TACO, TACOU, TACOW)  (CIK 0002033122)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2033122/000182912626013871/0001829126-26-013871-index.htm)
-
 - **10-D** | Wells Fargo Commercial Mortgage Trust 2020-C58  (CIK 0001827054)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1827054/000188852426023798/0001888524-26-023798-index.htm)
 
@@ -143,6 +155,9 @@
 
 - **497** | BNY Mellon Advantage Funds, Inc.  (CIK 0000914775)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/914775/000003014626000554/0000030146-26-000554-index.htm)
+
+- **497** | Bitwise Funds Trust  (CIK 0001928561)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1928561/000121390026134153/0001213900-26-134153-index.htm)
 
 - **485BPOS** | Harbor ETF Trust  (CIK 0001860434)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526512540/0001193125-26-512540-index.htm)
