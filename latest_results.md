@@ -1,26 +1,5 @@
 ## 📁 Other Filings
 
-- **424B3** | 21Shares Solana Staking ETF  (TSOL)  (CIK 0002028834)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/0001213900-26-133583-index.htm)
-
-- **424B3** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026133588/0001213900-26-133588-index.htm)
-
-- **S-1/A** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006276/0001185185-26-006276-index.htm)
-
-- **8-K** | 21Shares Solana Staking ETF  (TSOL)  (CIK 0002028834)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm)
-
-- **8-K** | 21Shares Dogecoin ETF  (TDOG)  (CIK 0002064314)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/0001213900-26-133586-index.htm)
-
-- **8-K** | 21Shares Ethereum Staking ETF  (TETH)  (CIK 0001992508)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/0001213900-26-133562-index.htm)
-
-- **8-K** | Cycurion, Inc.  (CYCU, CYCUW)  (CIK 0001868419)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1868419/000149315226058595/0001493152-26-058595-index.htm)
-
 - **424B3** | SRX Global Inc.  (SRXH)  (CIK 0001471727)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1471727/000149315226058842/0001493152-26-058842-index.htm)
 
@@ -30,32 +9,20 @@
 - **424B3** | Z Squared Inc.  (ZSQR)  (CIK 0001759186)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1759186/000118518526006294/0001185185-26-006294-index.htm)
 
-- **10-K** | CEMTREX INC  (CETX, CETXP)  (CIK 0001435064)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1435064/000143774926040852/0001437749-26-040852-index.htm)
+- **10-Q** | ProPhase Labs, Inc.  (PRPH)  (CIK 0000868278)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/868278/000149315226059128/0001493152-26-059128-index.htm)
 
-- **424B5** | OpenWorld, Inc.  (OPNW)  (CIK 0001104038)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1104038/000121465926015873/0001214659-26-015873-index.htm)
-
-- **424B3** | 21Shares Sui Staking ETF  (TSUI)  (CIK 0002061626)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2061626/000121390026133267/0001213900-26-133267-index.htm)
+- **S-3** | QUANTUM X LABS INC.  (QXL)  (CIK 0000797542)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/797542/000149315226059054/0001493152-26-059054-index.htm)
 
 - **10-K/A** | FARADAY FUTURE INTELLIGENT ELECTRIC INC.  (FFAI)  (CIK 0001805521)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1805521/000162828026081509/0001628280-26-081509-index.htm)
 
-- **424B3** | Grayscale Bitcoin Trust ETF  (GBTC)  (CIK 0001588489)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1588489/000119312526513522/0001193125-26-513522-index.htm)
-
-- **424B3** | Grayscale Ethereum Staking Mini ETF  (ETH)  (CIK 0002020455)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2020455/000119312526513517/0001193125-26-513517-index.htm)
-
-- **10-K** | CIMG Inc.  (CIMG)  (CIK 0001527613)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1527613/000149315226058619/0001493152-26-058619-index.htm)
+- **S-1** | Apimeds Pharmaceuticals US, Inc.  (APUS)  (CIK 0001894525)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1894525/000121390026134625/0001213900-26-134625-index.htm)
 
 - **DEFM14C** | Global Arena Holding, Inc.  (GAHC)  (CIK 0001138724)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1138724/000149315226058711/0001493152-26-058711-index.htm)
-
-- **40-F** | Bitzero Holdings Inc.  (AIBZ)  (CIK 0002100457)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2100457/000106299326006697/0001062993-26-006697-index.htm)
 
 - **S-4/A** | Iron Horse Acquisition II Corp.  (IRHO, IRHOR, IRHOU)  (CIK 0002051985)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2051985/000121390026134100/0001213900-26-134100-index.htm)
@@ -63,35 +30,26 @@
 - **F-3** | OBOOK HOLDINGS INC.  (OWLS)  (CIK 0002025416)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2025416/000119312526514676/0001193125-26-514676-index.htm)
 
-- **S-1/A** | DMINT, Inc.  (CIK 0001996450)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1996450/000118518526006261/0001185185-26-006261-index.htm)
+- **424B5** | Veraxa Biotech AG - Post de-SPAC  (VRXA, VRXAW)  (CIK 0002079109)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2079109/000182912626014035/0001829126-26-014035-index.htm)
 
-- **POS AM** | Veraxa Biotech AG - Post de-SPAC  (VRXA, VRXAW)  (CIK 0002079109)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2079109/000182912626013894/0001829126-26-013894-index.htm)
+- **424B5** | Veraxa Biotech AG - Post de-SPAC  (VRXA, VRXAW)  (CIK 0002079109)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2079109/000182912626014038/0001829126-26-014038-index.htm)
 
-- **POS AM** | Veraxa Biotech AG - Post de-SPAC  (VRXA, VRXAW)  (CIK 0002079109)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2079109/000182912626013893/0001829126-26-013893-index.htm)
+- **8-K** | Zoned Properties, Inc.  (ZDPY)  (CIK 0001279620)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1279620/000121390026134660/0001213900-26-134660-index.htm)
 
-- **F-1** | Veraxa Biotech AG - Post de-SPAC  (VRXA, VRXAW)  (CIK 0002079109)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2079109/000182912626013890/0001829126-26-013890-index.htm)
+- **424B5** | Digi Power X Inc.  (DGXX)  (CIK 0001854368)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1854368/000121390026134599/0001213900-26-134599-index.htm)
 
-- **F-1** | Elong Power Holding Ltd.  (ELPW)  (CIK 0002015691)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/0001493152-26-058548-index.htm)
+- **8-K** | Digi Power X Inc.  (DGXX)  (CIK 0001854368)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/0001213900-26-134622-index.htm)
 
-- **8-K** | Teucrium Commodity Trust  (BTCK, CANE, CORN, SOYB, TAGS, WEAT)  (CIK 0001471824)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/0001999371-26-028663-index.htm)
+- **8-K** | Nakamoto Inc.  (NAKA, NAKAW)  (CIK 0001946573)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1946573/000149315226059060/0001493152-26-059060-index.htm)
 
-- **S-4/A** | Berto Acquisition Corp.  (TACO, TACOU, TACOW)  (CIK 0002033122)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2033122/000182912626013871/0001829126-26-013871-index.htm)
-
-- **497** | MUTUAL FUND SERIES TRUST  (CIK 0001355064)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1355064/000158064226008715/0001580642-26-008715-index.htm)
-
-- **8-K** | Canary Marinade Solana ETF  (SOLC)  (CIK 0002041869)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2041869/000199937126028748/0001999371-26-028748-index.htm)
-
-- **8-K/A** | BMO 2026-5C17 Mortgage Trust  (CIK 0002155223)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/2155223/000153949726003424/0001539497-26-003424-index.htm)
+- **S-4** | Plum Acquisition Corp. IV  (PLMK, PLMKU, PLMKW)  (CIK 0002030482)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/2030482/000121390026134662/0001213900-26-134662-index.htm)
 
 - **8-K** | BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/2168148/000153949726003434/0001539497-26-003434-index.htm)
@@ -102,14 +60,8 @@
 - **N-2/A** | HPS Corporate Lending Fund  (CIK 0001838126)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1838126/000119312526515192/0001193125-26-515192-index.htm)
 
-- **6-K** | Argo Blockchain Plc  (ARBK)  (CIK 0001841675)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1841675/000119312526513670/0001193125-26-513670-index.htm)
-
 - **6-K** | SOLAI Ltd  (SLAIY)  (CIK 0001517496)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1517496/000110465926141798/0001104659-26-141798-index.htm)
-
-- **6-K** | Lion Group Holding Ltd  (LGHL)  (CIK 0001806524)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1806524/000121390026133357/0001213900-26-133357-index.htm)
 
 - **6-K** | NIP Group Inc.  (NIPG)  (CIK 0001966233)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1966233/000149315226058870/0001493152-26-058870-index.htm)
@@ -136,9 +88,6 @@
   [View Filing](https://www.sec.gov/Archives/edgar/data/1864055/000149315226058879/0001493152-26-058879-index.htm)
 
 - **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006692/0001062993-26-006692-index.htm)
-
-- **6-K** | SOL Strategies Inc.  (STKE)  (CIK 0001846839)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1846839/000106299326006707/0001062993-26-006707-index.htm)
 
 - **487** | FT 13396  (CIK 0002154586)  
@@ -147,33 +96,42 @@
 - **485APOS** | iSHARES TRUST  (CIK 0001100663)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1100663/000119312526514910/0001193125-26-514910-index.htm)
 
-- **485BPOS** | MORGAN STANLEY PATHWAY FUNDS  (CIK 0000875186)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/875186/000119312526513192/0001193125-26-513192-index.htm)
-
-- **1-A POS** | Immersed Inc.  (CIK 0001817417)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1817417/000110465926141391/0001104659-26-141391-index.htm)
-
-- **10-D** | BANK 2020-BNK29  (CIK 0001830315)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1830315/000188852426024090/0001888524-26-024090-index.htm)
-
-- **10-D** | Wells Fargo Commercial Mortgage Trust 2020-C58  (CIK 0001827054)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1827054/000188852426023798/0001888524-26-023798-index.htm)
+- **DEF 14C** | VIDA Global Inc.  (VIDA)  (CIK 0001973062)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1973062/000149315226059037/0001493152-26-059037-index.htm)
 
 - **497** | Bitwise Funds Trust  (CIK 0001928561)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1928561/000121390026134153/0001213900-26-134153-index.htm)
 
-- **497** | BNY Mellon Absolute Insight Funds, Inc.  (CIK 0001635295)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1635295/000003014626000555/0000030146-26-000555-index.htm)
+- **497** | ALLSPRING FUNDS TRUST  (CIK 0001081400)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1081400/000108140026000651/0001081400-26-000651-index.htm)
 
-- **497** | BNY Mellon Advantage Funds, Inc.  (CIK 0000914775)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/914775/000003014626000554/0000030146-26-000554-index.htm)
+- **485BPOS** | AMERICAN MUTUAL FUND  (CIK 0000005506)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/5506/000005193126001349/0000051931-26-001349-index.htm)
 
-- **485BPOS** | Harbor ETF Trust  (CIK 0001860434)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1860434/000119312526512540/0001193125-26-512540-index.htm)
+- **485BPOS** | American Funds Global Insight Fund  (CIK 0001785347)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1785347/000005193126001369/0000051931-26-001369-index.htm)
+
+- **485BPOS** | American Funds International Vantage Fund  (CIK 0001785336)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1785336/000005193126001362/0000051931-26-001362-index.htm)
+
+- **485BPOS** | American Funds Retirement Income Portfolio Series  (CIK 0001640102)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1640102/000005193126001336/0000051931-26-001336-index.htm)
+
+- **485BPOS** | AMERICAN FUNDS PORTFOLIO SERIES  (CIK 0001537151)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1537151/000005193126001421/0000051931-26-001421-index.htm)
+
+- **485BPOS** | American Funds Target Date Retirement Series  (CIK 0001380175)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1380175/000005193126001373/0000051931-26-001373-index.htm)
 
 - **485BPOS** | NEW WORLD FUND INC  (CIK 0001073330)  
   [View Filing](https://www.sec.gov/Archives/edgar/data/1073330/000005193126001357/0000051931-26-001357-index.htm)
 
-- **485BPOS** | WisdomTree Trust  (CIK 0001350487)  
-  [View Filing](https://www.sec.gov/Archives/edgar/data/1350487/000121465926015884/0001214659-26-015884-index.htm)
+- **485BPOS** | AMERICAN FUNDS GLOBAL BALANCED FUND  (CIK 0001505612)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1505612/000005193126001363/0000051931-26-001363-index.htm)
+
+- **485BPOS** | CAPITAL INCOME BUILDER  (CIK 0000811968)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/811968/000005193126001353/0000051931-26-001353-index.htm)
+
+- **485BPOS** | AMERICAN FUNDS COLLEGE TARGET DATE SERIES  (CIK 0001547011)  
+  [View Filing](https://www.sec.gov/Archives/edgar/data/1547011/000005193126001405/0000051931-26-001405-index.htm)
 
